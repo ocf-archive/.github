@@ -1,6 +1,6 @@
 # Open Camera Firmware Archive
 
-Companion reverse-engineering repositories for **[Open Camera Firmware](https://github.com/iampaulc/open-camera-firmware)** — the multi-brand camera firmware toolkit maintained by [@iampaulc](https://github.com/iampaulc).
+Companion reverse-engineering repositories for **[Open Camera Firmware](https://github.com/iampaulc/open-camera-firmware)** the multi-brand camera firmware toolkit maintained by [@iampaulc](https://github.com/iampaulc).
 
 ## Main Toolkit
 
